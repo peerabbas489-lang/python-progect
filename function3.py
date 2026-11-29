@@ -10,4 +10,4 @@ a= int(input())
 b= int(input())
 c=int(input())
 mark=ball(a,b)
-print(mark*c)
+print(mark)higiihihih
